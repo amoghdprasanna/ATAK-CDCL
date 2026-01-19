@@ -1,0 +1,9 @@
+com.atakmap.android.cotinjector.plugin.app-debug-0 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\build-types\debug\res
+com.atakmap.android.cotinjector.plugin.app-aeronet-1 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\build\generated\res\pngs\aeronet\debug
+com.atakmap.android.cotinjector.plugin.app-aeronet-2 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\build\generated\res\resValues\aeronet\debug
+com.atakmap.android.cotinjector.plugin.app-mergeAeronetDebugResources-3 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\build\intermediates\incremental\aeronetDebug\mergeAeronetDebugResources\merged.dir
+com.atakmap.android.cotinjector.plugin.app-mergeAeronetDebugResources-4 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\build\intermediates\incremental\aeronetDebug\mergeAeronetDebugResources\stripped.dir
+com.atakmap.android.cotinjector.plugin.app-merged_res-5 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\build\intermediates\merged_res\aeronetDebug
+com.atakmap.android.cotinjector.plugin.app-aeronet-6 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\aeronet\res
+com.atakmap.android.cotinjector.plugin.app-aeronetDebug-7 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\aeronetDebug\res
+com.atakmap.android.cotinjector.plugin.app-main-8 C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\res

@@ -1,0 +1,64 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.atakmap.android.cotinjector.plugin.aeronet"
+4    android:versionCode="1"
+5    android:versionName="0.1 () - [5.5.0]" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:7:22-76
+14
+15    <application
+15-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:9:5-30:19
+16        android:allowBackup="false"
+16-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:10:9-36
+17        android:debuggable="true"
+18        android:description="@string/app_desc"
+18-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:13:9-47
+19        android:extractNativeLibs="true"
+19-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:14:9-41
+20        android:icon="@drawable/ic_launcher"
+20-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:11:9-45
+21        android:label="@string/app_name"
+21-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:12:9-41
+22        android:theme="@style/AppTheme" >
+22-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:15:9-40
+23        <meta-data
+23-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:18:9-69
+24            android:name="plugin-api"
+24-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:18:20-45
+25            android:value="4.6.0" />
+25-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:18:46-67
+26        <meta-data
+26-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:19:9-78
+27            android:name="app_desc"
+27-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:19:20-43
+28            android:value="@string/app_desc" />
+28-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:19:44-76
+29
+30        <!-- Plugin discovery activity for ATAK 4.6.0+ -->
+31        <activity
+31-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:22:9-29:20
+32            android:name="com.atakmap.app.component"
+32-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:23:13-53
+33            android:exported="true" >
+33-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:24:13-36
+34            <intent-filter android:label="@string/app_name" >
+34-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:26:13-28:29
+34-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:26:28-60
+35                <action android:name="com.atakmap.app.component" />
+35-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:27:17-68
+35-->C:\Users\amogh\Tak\ATAK-CIV-5.5.1.8-SDK\samples\cotinjector\app\src\main\AndroidManifest.xml:27:25-65
+36            </intent-filter>
+37        </activity>
+38    </application>
+39
+40</manifest>

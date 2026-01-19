@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fadeScrollbars="false"
+    android:layout_marginLeft="3dp"
+    android:layout_marginRight="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GPS Tracker Simulation"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="12dp"/>
+
+        <!-- Callsign Input -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Callsign:"
+            android:textSize="14sp"/>
+        
+        <EditText
+            android:id="@+id/callsignEntry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="SIM-1"
+            android:text="SIM-1"
+            android:inputType="text"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"/>
+
+        <!-- Start Position -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Position:"
+            android:textSize="14sp"
+            android:paddingTop="8dp"/>
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            
+            <EditText
+                android:id="@+id/startLatEntry"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Latitude"
+                android:text="38.9897"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="@android:color/white"
+                android:textSize="14sp"
+                android:layout_marginEnd="4dp"/>
+            
+            <EditText
+                android:id="@+id/startLonEntry"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Longitude"
+                android:text="-76.9378"
+                android:inputType="numberDecimal|numberSigned"
+                android:textColor="@android:color/white"
+                android:textSize="14sp"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/useCurrentPosBtn"
+            style="@style/darkButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Use Current Map Center"
+            android:textSize="12sp"
+            android:padding="4dp"/>
+
+        <!-- Interval Input -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Interval (ms):"
+            android:textSize="14sp"
+            android:paddingTop="8dp"/>
+        
+        <EditText
+            android:id="@+id/intervalEntry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="1000"
+            android:text="1000"
+            android:inputType="number"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"/>
+
+        <!-- Speed Input -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Speed (m/s):"
+            android:textSize="14sp"
+            android:paddingTop="8dp"/>
+        
+        <EditText
+            android:id="@+id/speedEntry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="5.0"
+            android:text="5.0"
+            android:inputType="numberDecimal"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"/>
+
+        <!-- Size Parameters (Radius / Side Length) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingTop="8dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="4dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Circle Radius (m):"
+                    android:textSize="12sp"/>
+
+                <EditText
+                    android:id="@+id/radiusEntry"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="100"
+                    android:text="100"
+                    android:inputType="numberDecimal"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="4dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Square Side (m):"
+                    android:textSize="12sp"/>
+
+                <EditText
+                    android:id="@+id/squareSideEntry"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="200"
+                    android:text="200"
+                    android:inputType="numberDecimal"
+                    android:textColor="@android:color/white"
+                    android:textSize="14sp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Mode Selection -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Path Mode (with trace):"
+            android:textSize="14sp"
+            android:paddingTop="12dp"
+            android:paddingBottom="8dp"/>
+
+        <!-- Mode Buttons Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+            
+            <Button
+                android:id="@+id/lineModeBtn"
+                style="@style/darkButton"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="Line\n(Blue)"
+                android:layout_marginEnd="4dp"
+                android:textSize="11sp"
+                android:gravity="center"/>
+            
+            <Button
+                android:id="@+id/circleModeBtn"
+                style="@style/darkButton"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="Circle ✓\n(Green)"
+                android:layout_marginStart="2dp"
+                android:layout_marginEnd="2dp"
+                android:textSize="11sp"
+                android:gravity="center"/>
+            
+            <Button
+                android:id="@+id/squareModeBtn"
+                style="@style/darkButton"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:text="Square\n(Red)"
+                android:layout_marginStart="4dp"
+                android:textSize="11sp"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- Clear Trace Button -->
+        <Button
+            android:id="@+id/clearTraceBtn"
+            style="@style/darkButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Clear All Traces"
+            android:layout_marginTop="8dp"
+            android:padding="8dp"
+            android:textSize="12sp"/>
+
+        <!-- Start/Stop Button -->
+        <Button
+            android:id="@+id/startStopBtn"
+            style="@style/darkButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start"
+            android:textSize="16sp"
+            android:layout_marginTop="12dp"
+            android:padding="10dp"/>
+
+        <!-- Status Display -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:background="#444444"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status Information:"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Status: stopped"
+            android:textSize="14sp"
+            android:textColor="#888888"/>
+
+        <TextView
+            android:id="@+id/positionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Position: --"
+            android:textSize="14sp"
+            android:paddingTop="4dp"/>
+
+        <TextView
+            android:id="@+id/velocityText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Velocity: --"
+            android:textSize="14sp"
+            android:paddingTop="4dp"/>
+
+        <TextView
+            android:id="@+id/courseText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Course: --"
+            android:textSize="14sp"
+            android:paddingTop="4dp"/>
+
+    </LinearLayout>
+</ScrollView>
