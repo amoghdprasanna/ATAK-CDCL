@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================== -->
+    <!-- APP INFO - Required by AndroidManifest.xml    -->
+    <!-- ============================================== -->
+    <string name="app_name">GPS Simulator</string>
+    <string name="app_desc">GPS Simulator Plugin - Simulates GPS movement with Circle, Line, and Square patterns</string>
+
+    <!-- ============================================== -->
+    <!-- MAIN LAYOUT - Required by main_layout.xml     -->
+    <!-- ============================================== -->
+    <string name="gps_sim_section_title">GPS Tracker Simulation</string>
+    <string name="gps_sim_description">Simulate GPS movement with different path patterns</string>
+    <string name="gps_sim_button">Open GPS Simulator</string>
+    <string name="gps_sim_features">Circle (Green) | Line (Blue) | Square (Red)</string>
+
+    <!-- ============================================== -->
+    <!-- GPS SIM LAYOUT                                -->
+    <!-- ============================================== -->
+    <string name="gps_sim_title">GPS Simulation</string>
+
+    <!-- Identity -->
+    <string name="callsign_label">Callsign</string>
+    <string name="callsign_hint">Enter callsign</string>
+    <string name="callsign_default">SIM-1</string>
+
+    <!-- Position -->
+    <string name="start_position_label">Start Position</string>
+    <string name="latitude_hint">Latitude</string>
+    <string name="longitude_hint">Longitude</string>
+    <string name="btn_gps">GPS</string>
+    <string name="btn_map_center">Map Center</string>
+    <string name="continue_from_last_label">Continue from last position</string>
+    <string name="last_position_format" formatted="false">Last: %.6f, %.6f</string>
+    <string name="no_last_position">No previous position</string>
+
+    <!-- Parameters -->
+    <string name="speed_label">Speed (m/s)</string>
+    <string name="default_speed">5.0</string>
+    <string name="interval_label">Interval (ms)</string>
+    <string name="default_interval">1000</string>
+    <string name="radius_label">Radius (m)</string>
+    <string name="default_radius">100</string>
+    <string name="square_label">Square (m)</string>
+    <string name="default_square">200</string>
+    <string name="line_label">Line (m)</string>
+    <string name="default_line">500</string>
+
+    <!-- Mode -->
+    <string name="path_mode_label">Path Mode</string>
+    <string name="mode_line">Line</string>
+    <string name="mode_circle">Circle</string>
+    <string name="mode_square">Square</string>
+
+    <!-- Actions -->
+    <string name="btn_clear">Clear</string>
+    <string name="btn_start">Start Simulation</string>
+    <string name="btn_stop">Stop</string>
+
+    <!-- Status -->
+    <string name="status_stopped">Stopped</string>
+    <string name="status_running" formatted="false">Running - %s mode</string>
+    <string name="info_position">Position: --</string>
+    <string name="info_velocity">Velocity: --</string>
+    <string name="info_course">Course: --</string>
+    <string name="format_position" formatted="false">Position: %.6f, %.6f</string>
+    <string name="format_velocity" formatted="false">Velocity: %.1f m/s</string>
+    <string name="format_course" formatted="false">Course: %.0f°</string>
+
+    <!-- Errors -->
+    <string name="error_gps_unavailable">GPS location not available</string>
+    <string name="error_invalid_coordinates">Invalid coordinates</string>
+    <string name="error_invalid_number">Invalid number format</string>
+    <string name="error_speed_range">Speed must be 0.5-100 m/s</string>
+    <string name="error_interval_min">Interval minimum 200ms</string>
+
+    <!-- Info -->
+    <string name="info_traces_cleared">Traces cleared</string>
+</resources>
